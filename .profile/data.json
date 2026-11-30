@@ -1,13 +1,13 @@
 {
- "key": "83009cbb",
+ "key": "76b8544",
  "stars": 1,
- "contributions": 164,
- "repos": 13,
+ "contributions": 166,
+ "repos": 14,
  "followers": 1,
  "languages": [
   [
    "Python",
-   610825
+   638696
   ],
   [
    "Rust",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 4
  },
  "pins": [],
@@ -136,6 +140,15 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "-11",
+   "url": "https://github.com/Gplay666/-11",
+   "text": "Скипайте, если вы не мой преподаватель (мало ли)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {
