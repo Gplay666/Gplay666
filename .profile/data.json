@@ -1,5 +1,5 @@
 {
- "key": "ae90ac72",
+ "key": "1ec835",
  "stars": 1,
  "contributions": 210,
  "repos": 15,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 4
  },
  "pins": [],
